@@ -1,0 +1,11 @@
+# Local Business Finder - Required Packages
+# Install all at once with: pip install -r requirements.txt
+
+# For making API calls to Overpass API and ip-api.com
+requests==2.31.0
+
+# For the web-based UI version
+streamlit==1.32.0
+
+# Note: tkinter and webbrowser come built into Python — no install needed!
+# Note: No API key required! This project uses the free Overpass API (OpenStreetMap)
